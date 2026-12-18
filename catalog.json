@@ -1,0 +1,14 @@
+{
+  "updatedAt": "2026-12-18T14:24:00+08:00",
+  "games": [
+    {
+      "id": "limbus-company",
+      "title": "Limbus Company Việt Hóa",
+      "status": "free",
+      "scoreOrProgress": "80%",
+      "genres": ["RPG", "turn base"],
+      "coverUrl": "https://raw.githubusercontent.com/thanhtule174-hub/kazikelauncherlibrary/main/covers/limbus_company_500x300.png",
+      "downloadUrl": "https://github.com/thanhtule174-hub/kazikelauncherlibrary/releases/download/limbus-vi-v1.0/limbus-vi.zip"
+    }
+  ]
+}
